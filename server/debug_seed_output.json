@@ -1,0 +1,6 @@
+{
+  "stdout": "Connected to MongoDB for seeding...\n✅ Admin created: admin@campuslive.com\n✅ User created: rahul@gmail.com\n✅ User created: priya@gmail.com\n✅ User created: amit@gmail.com\n✅ User created: sneha@gmail.com\n✅ Event created: Tech Fest 2025 — Hackathon\n✅ Event created: Cultural Night — Rhythm & Soul\n✅ Event created: Sports Day — Annual Athletics\n✅ Event created: Workshop — AI & Machine Learning\n✅ Event created: Entrepreneurship Summit 2025\n\n🎉 Seeding complete!\n\n📋 Login Credentials:\n   Admin  → admin@campuslive.com / Admin@123\n   User 1 → rahul@gmail.com / User@123\n   User 2 → priya@gmail.com / User@123\n   User 3 → amit@gmail.com / User@123\n   User 4 → sneha@gmail.com / User@123\n",
+  "stderr": "",
+  "exitCode": 0,
+  "error": null
+}

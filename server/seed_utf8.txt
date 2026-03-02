@@ -1,0 +1,9 @@
+﻿node : Γ¥î Seeding failed: The `uri` parameter to `openUri()` must be a string, got "undefined". Make sure the first 
+parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.
+At line:1 char:61
++ ... nd\Desktop\college_fest\campuslive\server'; node seed.js 2>&1 | Tee-O ...
++                                                 ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Γ¥î Seeding fai...)` is a string.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
